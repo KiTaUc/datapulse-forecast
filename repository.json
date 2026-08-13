@@ -1,0 +1,12 @@
+{
+  "repository": "datapulse-forecast",
+  "title": "DataPulse Forecast",
+  "description": "CSV-first панель анализа спроса с прозрачным скользящим средним и экспортом результата.",
+  "topics": [
+    "data-analysis",
+    "csv",
+    "forecasting",
+    "dashboard",
+    "javascript"
+  ]
+}
